@@ -1,0 +1,25 @@
+rows read: 3186; decoded positions used for GC: 56 of 60
+rows whose sequence appears more than once (all copies dropped): 310
+after de-duplication: 2876 {'EI': 619, 'IE': 606, 'N': 1651}
+
+sample: seed=554, 48 per group, n=96
+
+Descriptives (GC fraction):
+       n    mean      sd  median      q1      q3     min     max
+EI  48.0  0.5439  0.1172  0.5714  0.4643  0.6250  0.3036  0.8036
+N   48.0  0.5089  0.1342  0.5000  0.3929  0.6071  0.3214  0.8929
+
+Assumption checks
+  EI: Shapiro-Wilk W=0.974, p=0.360; skew=-0.23; 1.5*IQR outliers=0
+  N: Shapiro-Wilk W=0.950, p=0.039; skew=0.56; 1.5*IQR outliers=0
+  Brown-Forsythe (Levene, median) equal-variance test: W=1.307, p=0.256; SD ratio=0.87
+
+Welch two-sample t-test (two-sided)
+  mean EI - mean N = 0.0350; t=1.360, df=92.3, p=0.1772; 95% CI (-0.0161, 0.0860)
+  Cohen's d = 0.28; approx 95% CI (-0.12, 0.68)
+
+Permutation test (difference in means, 10,000 shuffles, two-sided): p=0.1823
+Mann-Whitney U (two-sided): U=1373.5, p=0.1049; P(EI > N, ties half)=0.596; rank-biserial r=0.19
+
+Context: across 2000 repeated random samples of 48+48: Welch p<.05 in 57%, Mann-Whitney p<.05 in 61%; sample mean differences ranged 0.006 to 0.103 (middle 95%)
+Reference, all de-duplicated rows (EI n=619, N n=1651): mean EI=0.5621, mean N=0.5071, diff=0.0550, Welch p=5.75e-20, MW p=5.40e-22

@@ -1,0 +1,48 @@
+$EI
+         n       mean         sd     median 
+48.0000000  0.5438988  0.1171816  0.5714286 
+
+$N
+         n       mean         sd     median 
+48.0000000  0.5089286  0.1341879  0.5000000 
+
+
+	Shapiro-Wilk normality test
+
+data:  ei
+W = 0.97401, p-value = 0.36
+
+
+	Shapiro-Wilk normality test
+
+data:  nn
+W = 0.94963, p-value = 0.03867
+
+            Df Sum Sq  Mean Sq F value Pr(>F)
+group        1 0.0058 0.005813   1.212  0.274
+Residuals   94 0.4510 0.004798               
+            Df Sum Sq  Mean Sq F value Pr(>F)
+group        1 0.0070 0.007029   1.307  0.256
+Residuals   94 0.5054 0.005377               
+[1] 0.8732646
+
+	Welch Two Sample t-test
+
+data:  ei and nn
+t = 1.36, df = 92.325, p-value = 0.1772
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.01609748  0.08603795
+sample estimates:
+mean of x mean of y 
+0.5438988 0.5089286 
+
+[1] 0.2776031
+[1] 0.190481
+
+	Wilcoxon rank sum test with continuity correction
+
+data:  ei and nn
+W = 1373.5, p-value = 0.1049
+alternative hypothesis: true location shift is not equal to 0
+

@@ -1,0 +1,23 @@
+
+	Welch Two Sample t-test
+
+data:  ei and nn
+t = 1.36, df = 92.325, p-value = 0.08858
+alternative hypothesis: true difference in means is greater than 0
+95 percent confidence interval:
+ -0.007754143          Inf
+sample estimates:
+mean of x mean of y 
+0.5438988 0.5089286 
+
+[1] -0.01609748  0.08603795
+attr(,"conf.level")
+[1] 0.95
+[1] 0.09379062
+
+	Wilcoxon rank sum test with continuity correction
+
+data:  ei and nn
+W = 1373.5, p-value = 0.05243
+alternative hypothesis: true location shift is greater than 0
+

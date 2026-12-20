@@ -1,0 +1,23 @@
+You have an unbalanced panel. Proceeding as such.
+You have an unbalanced panel. Proceeding as such.
+You have an unbalanced panel. Proceeding as such.
+You have an unbalanced panel. Proceeding as such.
+You have an unbalanced panel. Proceeding as such.
+You have an unbalanced panel. Proceeding as such.
+There were 16 warnings (use warnings() to see them)
+Early third-party states (dropped in drop_early): Florida, Maine, Maryland, Massachusetts, Michigan, New York, Ohio, Oklahoma, Utah, Virginia, Washington, West Virginia 
+
+                     spec states treated_by_2016 avg_post   se    lo   hi
+1   pharm_only unweighted     50              42     0.53 1.83 -3.05 4.10
+2 pharm_only pop-weighted     50              42    -0.25 1.10 -2.41 1.91
+3       either unweighted     50              44     1.34 1.98 -2.55 5.23
+4     either pop-weighted     50              44     1.39 0.97 -0.51 3.29
+5   drop_early unweighted     38              31     0.90 2.13 -3.27 5.06
+6 drop_early pop-weighted     38              31     0.71 0.80 -0.86 2.27
+  pre_min pre_max pre_sig
+1   -1.92   -0.83     4/7
+2   -0.85   -0.34     0/7
+3   -1.75   -0.86     5/7
+4   -1.19   -0.63     5/7
+5   -1.73   -0.94     5/7
+6   -0.99   -0.56     2/7

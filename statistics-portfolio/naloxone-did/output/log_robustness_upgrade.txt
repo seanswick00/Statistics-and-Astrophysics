@@ -1,0 +1,40 @@
+You have a balanced panel. Setting allow_unbalanced_panel = FALSE.
+You have a balanced panel. Setting allow_unbalanced_panel = FALSE.
+You have a balanced panel. Setting allow_unbalanced_panel = FALSE.
+You have a balanced panel. Setting allow_unbalanced_panel = FALSE.
+Warning messages:
+1: In did_standardization(data, args) :
+  Some groups in your dataset have very few observations, which may cause estimation problems.
+  Check groups: 2020,2016,2021.
+2: In att_gt("opioid_rate", "year", "id", "G", data = d, control_group = "notyettreated",  :
+  Not returning pre-test Wald statistic due to singular covariance matrix
+3: In did_standardization(data, args) :
+  Some groups in your dataset have very few observations, which may cause estimation problems.
+  Check groups: 2020,2016,2021.
+4: In att_gt("opioid_rate", "year", "id", "G", data = d, control_group = "notyettreated",  :
+  Not returning pre-test Wald statistic due to singular covariance matrix
+5: In did_standardization(data, args) :
+  Some groups in your dataset have very few observations, which may cause estimation problems.
+  Check groups: 2018,2017,2020,2021.
+6: In att_gt("opioid_rate", "year", "id", "G", data = d, control_group = "notyettreated",  :
+  Not returning pre-test Wald statistic due to singular covariance matrix
+7: In did_standardization(data, args) :
+  Some groups in your dataset have very few observations, which may cause estimation problems.
+  Check groups: 2018,2017,2020,2021.
+8: In att_gt("opioid_rate", "year", "id", "G", data = d, control_group = "notyettreated",  :
+  Not returning pre-test Wald statistic due to singular covariance matrix
+                      spec n_states
+1   start 2015, unweighted       23
+2 start 2015, pop-weighted       23
+3   start 2016, unweighted       36
+4 start 2016, pop-weighted       36
+                                                           treated avg_post
+1 Minnesota (2020), New York (2016), Oregon (2016), Vermont (2021)    -3.38
+2 Minnesota (2020), New York (2016), Oregon (2016), Vermont (2021)    -1.63
+3    Hawaii (2018), Maine (2017), Minnesota (2020), Vermont (2021)    -0.21
+4    Hawaii (2018), Maine (2017), Minnesota (2020), Vermont (2021)    -0.34
+    se    lo   hi
+1 1.86 -7.03 0.27
+2 1.66 -4.88 1.61
+3 1.24 -2.65 2.23
+4 1.17 -2.63 1.95

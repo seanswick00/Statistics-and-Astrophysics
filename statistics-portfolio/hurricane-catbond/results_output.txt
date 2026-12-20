@@ -1,0 +1,30 @@
+storms 743, hurricanes 319, mean 6.93, var 9.26
+trigger storms 34, thinning p = 0.107, trigger rate 0.74
+
+== hurricanes: mean 6.93, var 9.26
+dispersion 1.34 (test p = 0.065); pre-1995 0.89, post-1995 1.17
+fixed    logL  -115.65  AIC  233.29  gain over fixed +0.00  chi2 p 0.39
+gamma    logL  -114.74  AIC  233.48  gain over fixed +0.91  chi2 p 0.55
+regimes  logL  -109.73  AIC  223.45  gain over fixed +5.92  chi2 p 0.57
+LR regimes vs fixed: 11.84, p = 0.001
+{'fixed': {'lam': np.float64(6.934782608695652)}, 'gamma': {'mu': np.float64(6.934782608695652), 'r': 22.2006948321538}, 'regimes': {'l1': np.float64(5.066666666666666), 'l2': np.float64(7.838709677419355)}}
+
+== trigger storms: mean 0.74, var 1.26
+dispersion 1.71 (test p = 0.002); pre-1995 1.14, post-1995 1.71
+fixed    logL   -57.50  AIC  117.00  gain over fixed +0.00
+gamma    logL   -54.54  AIC  113.07  gain over fixed +2.96
+regimes  logL   -54.65  AIC  113.30  gain over fixed +2.85
+LR regimes vs fixed: 5.70, p = 0.017
+{'fixed': {'lam': np.float64(0.7391304347826086)}, 'gamma': {'mu': np.float64(0.7391304347826086), 'r': 1.0998824052387262}, 'regimes': {'l1': np.float64(0.3333333333333333), 'l2': np.float64(0.9354838709677419)}}
+
+2026 price per $100: interest (= expected loss), P(any loss), P(total loss)
+observed 1980-2025 $36.26  43.5%  21.7%
+observed 1995-2025 $43.48  51.6%  29.0%
+fixed    $40.15  52.1%  21.3%
+gamma    $34.70  43.2%  21.0%
+regimes  $48.28  60.7%  28.1%
+
+backtest 2000-2025, $100 per season; actual loss $1148
+fixed    interest $874  running total $-274
+gamma    interest $711  running total $-437
+regimes  interest $1130  running total $-18
